@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: brisket-watch-api
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn -w 2 -b 0.0.0.0:$PORT api:app
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+
+  - type: cron
+    name: brisket-scraper
+    runtime: python
+    schedule: "0 0 * * 0"   # every Sunday midnight
+    buildCommand: pip install -r requirements.txt
+    startCommand: python scraper.py

@@ -1,0 +1,25 @@
+{
+  "last_updated": "2026-02-27T01:33:29.348115",
+  "sightings": [
+    {
+      "id": "2026-02-25-lunch",
+      "date": "2026-02-25",
+      "label": "Wed Feb 25",
+      "meal": "Lunch",
+      "time": "11:30 AM \u2013 2:00 PM",
+      "station": "SMOKE & FIRE LUNCH",
+      "item_name": "Braised Brisket",
+      "location": "Stevenson Dining Hall"
+    },
+    {
+      "id": "2026-03-02-lunch",
+      "date": "2026-03-02",
+      "label": "Mon Mar 2",
+      "meal": "Lunch",
+      "time": "11:30 AM \u2013 2:00 PM",
+      "station": "SMOKE & FIRE LUNCH",
+      "item_name": "Corned Beef Brisket",
+      "location": "Stevenson Dining Hall"
+    }
+  ]
+}
